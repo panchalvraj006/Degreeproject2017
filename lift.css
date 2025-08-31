@@ -1,0 +1,138 @@
+﻿body 
+{
+	background-image:url(bg.png);
+}
+.templatemo_topmenu{
+
+	
+ margin-left:150px;
+	width: 1000px;
+ height:40px;
+}
+
+
+.templatemo_topmenu ul {
+
+	list-style: none;
+
+	padding: 0px;
+
+	margin: 0px;
+
+}
+
+.templatemo_topmenu li{
+
+	display: inline;
+
+}
+
+.templatemo_topmenu li a{
+
+	float: left;
+
+	font-family: Arial, Helvetica, sans-serif;
+
+	font-size: 14px;
+
+	font-weight: bold;
+
+	text-align: center;
+
+	color: #ffffff;
+
+	width: 130px;
+
+	height: 36px;
+
+	margin-left: 5px;
+
+	margin-right: 5px;
+
+	padding-top: 14px;
+
+}
+
+.templatemo_topmenu li a:hover, .templatemo_topmenu li .current{
+
+	color: #beb000;
+
+	background: url(templatemo_button_hover.jpg) no-repeat;
+
+}
+
+#templatemo_footer 
+{
+
+	float: left;
+
+
+
+	text-align: center;
+
+	width: 1000px;
+
+	height: 30px;
+
+	 background-color:#95D9F8;
+
+	
+	
+}
+#Container
+{
+    width:  1000px;
+ margin-left:150px;
+    background: url("../Images/BorderBG.gif") repeat;
+    border: 1px solid #FFFFFF;
+    outline: 1px solid #D8D8D8;
+    padding: 15px;
+}
+
+#ContentContainer
+{
+    background: #FFFFFF;
+    border: 1px solid #CCCCCC;
+    outline: 1px solid #FFFFFF;
+    padding: 15px;
+}
+
+/* <<<<<<<<<< END NESTED MASTER PAGE STYLES >>>>>>>>>> */
+
+/* <<<<<<<<<< START VERTICAL NAVIGATION STYLES >>>>>>>>>> */
+
+#VerticalNavigation
+{
+    list-style: none;
+}
+
+    #VerticalNavigation li
+    {
+        display: inline;
+        line-height: 35px;
+        padding: 0px 13px;
+        /*background-image: url('../Images/MenuBG1.png');
+        background-repeat: repeat-x;
+        width: 237px;*/
+    }
+
+        #VerticalNavigation li a
+        {
+            color: #464646;
+            border: 1px solid #464646;
+            text-transform: uppercase;
+            text-decoration: none;
+            font-size: 14px;
+            background-color: silver;
+            padding: 5px 6px;
+        }
+
+            #VerticalNavigation li a:hover
+            {
+                background-color: #444444;
+                color: #FFFFFF;
+                text-transform: uppercase;
+                text-decoration: none;
+                font-size: 14px;
+            }
+

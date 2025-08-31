@@ -1,0 +1,61 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="UserHome.master.cs" Inherits="SiteMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title></title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server">
+    <div class="page">
+        <div class="header">
+            <div class="title">
+                <h1>
+                 Digital Vehicle Parking System
+                </h1>
+            </div>
+            <div class="loginDisplay">
+                <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    <AnonymousTemplate>
+                        <asp:Button ID="Button1" runat="server" Text="Logout" onclick="Button1_Click" />  
+                    </AnonymousTemplate>
+                    <LoggedInTemplate>
+                        Welcome <span class="bold"><asp:LoginName ID="HeadLoginName" runat="server" /></span>!
+                        [ <asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" LogoutText="Log Out" LogoutPageUrl="~/"/> ]
+                    </LoggedInTemplate>
+                </asp:LoginView>
+            </div>
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" 
+                    EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal" 
+                    Font-Size="12pt" ForeColor="White">
+                    <DynamicMenuStyle BackColor="White" />
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/UserHome.aspx" Text="Home"/>
+                        <asp:MenuItem NavigateUrl="~/Default2.aspx" Text="ViewParkingInfo" 
+                            Value="ViewChallan"/>
+                        <asp:MenuItem Text="ViewParkingHistory" Value="ViewChallanHistory" 
+                            NavigateUrl="~/UserParkingHistory.aspx"></asp:MenuItem>
+                        <asp:MenuItem Text="PaymentHistory" Value="PaymentHistory" 
+                            NavigateUrl="~/UserPaymentHistory.aspx"></asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/UserRegistration.aspx" Text="ViewVehicleRegistrationInfo" 
+                            Value="About"></asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+        <div class="clear">
+        </div>
+    </div>
+    <div class="footer">
+       @2019
+    </div>
+    </form>
+</body>
+</html>
